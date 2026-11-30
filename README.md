@@ -57,7 +57,7 @@ O projeto utiliza `@media` para adaptar a apresentação dos elementos em difere
 
 ## 👩‍💻 Autoria
 
-Desenvolvido por **Isadora Moraes Navarro**, como atividade prática da disciplina de LIMA.
+Desenvolvido por **Ana Julia Valentim de Maria**, como atividade prática da disciplina de LIMA.
 
 ---
 
